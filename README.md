@@ -1,15 +1,4 @@
-## Hi there 👋
-
-<!--
-**Aditya070750/Aditya070750** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...a# 💫 About Me:
+# 💫 About Me:
 I’m an Electronics and Communication Engineering (ECE) student passionate about technology, IoT, and innovation.<br>I enjoy building practical projects and exploring how hardware and software can solve real-world problems.<br>I’m continuously learning new skills in programming, AI, IoT, and web development.<br>Always curious and driven to grow as a developer and problem solver.
 
 
@@ -27,7 +16,3 @@ I’m an Electronics and Communication Engineering (ECE) student passionate abou
 [![](https://visitcount.itsvg.in/api?id=Aditya070750&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
